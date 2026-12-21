@@ -1,0 +1,84 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2006                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volVectorField;
+    object      U;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+dimensions      [0 1 -1 0 0 0 0];
+
+internalField   uniform (3 0 0);
+
+boundaryField
+{
+    inlet
+    {
+        type            codedFixedValue;
+        value           uniform (3 0 0);
+        name            laminarBoundaryLayerProfile;
+
+        code
+        #{
+            const vectorField& Cf = patch().Cf();
+            vectorField& U = *this;
+
+            const scalar U_inf = 3.0;      // Vitesse libre (m/s)
+            const scalar delta = 0.010;    // Epaisseur de couche limite (m)
+
+            forAll(Cf, faceI)
+            {
+                const scalar y = Cf[faceI].y();
+
+                if (y <= delta && y > 0.0)
+                {
+                    const scalar eta = y / delta;
+                    // Profil laminaire cubique de Pohlhausen (sans singularite en y=0)
+                    const scalar u = U_inf * (1.5 * eta - 0.5 * eta * eta * eta);
+                    U[faceI] = vector(u, 0.0, 0.0);
+                }
+                else
+                {
+                    U[faceI] = vector(U_inf, 0.0, 0.0);
+                }
+            }
+        #};
+    }
+
+    outlet
+    {
+        type            inletOutlet;
+        inletValue      uniform (0 0 0);
+        value           uniform (3 0 0);
+    }
+
+    bottomWall
+    {
+        type            noSlip;
+    }
+
+    obstacle
+    {
+        type            noSlip;
+    }
+
+    topWall
+    {
+        type            slip;
+    }
+
+    frontAndBack
+    {
+        type            empty;
+    }
+}
+
+// ************************************************************************* //

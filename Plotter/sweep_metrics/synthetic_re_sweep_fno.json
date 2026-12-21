@@ -1,0 +1,807 @@
+{
+  "metadata": {
+    "model": {
+      "label": "FNO_E6.1a",
+      "best_epoch": 455
+    },
+    "num_points": 50,
+    "re_range": [
+      50.0,
+      2300.0
+    ],
+    "train_Re_range": [
+      72.5,
+      2235.0
+    ],
+    "reattach_method": "streamfunction",
+    "smooth_sigma_H": 0.0
+  },
+  "bifurcation_analysis": {
+    "window_Re": [
+      700.0,
+      850.0
+    ],
+    "Cd_jump": {
+      "Re_crit_est": 786.6831999999999,
+      "max_abs_slope": 0.01610792199305459,
+      "signed_slope": 0.01610792199305459
+    },
+    "Lr_over_H_jump": {
+      "Re_crit_est": 782.4286,
+      "max_abs_slope": 1.8495318135785992,
+      "signed_slope": -1.8495318135785992
+    }
+  },
+  "regime_summary": {
+    "ood_low": {
+      "num_points": 1,
+      "re_range": [
+        50.0,
+        50.0
+      ],
+      "Cd": {
+        "mean": 0.7511288523674011,
+        "min": 0.7511288523674011,
+        "max": 0.7511288523674011,
+        "Re_crit_est": null,
+        "max_abs_slope": null,
+        "signed_slope": null
+      },
+      "Lr_over_H": {
+        "valid_points": 1,
+        "mean": 3.983001569913632,
+        "min": 3.983001569913632,
+        "max": 3.983001569913632,
+        "Re_crit_est": null,
+        "max_abs_slope": null,
+        "signed_slope": null
+      },
+      "div_dimless_rms": {
+        "mean": 0.023238014429807663,
+        "max": 0.023238014429807663
+      }
+    },
+    "steady_subcritical": {
+      "num_points": 11,
+      "re_range": [
+        85.0644,
+        510.521
+      ],
+      "Cd": {
+        "mean": 0.526872989806262,
+        "min": 0.4791141152381897,
+        "max": 0.6687183976173401,
+        "Re_crit_est": 106.33725000000001,
+        "max_abs_slope": 0.0015847401758638418,
+        "signed_slope": -0.0015847401758638418
+      },
+      "Lr_over_H": {
+        "valid_points": 5,
+        "mean": 15.57288051120807,
+        "min": 9.11412398354543,
+        "max": 20.610335026820533,
+        "Re_crit_est": 106.33725000000001,
+        "max_abs_slope": 0.0921140709574882,
+        "signed_slope": 0.0921140709574882
+      },
+      "div_dimless_rms": {
+        "mean": 0.01648590840737928,
+        "max": 0.021319419145584106
+      }
+    },
+    "weak_flapping": {
+      "num_points": 7,
+      "re_range": [
+        553.0667,
+        771.7922
+      ],
+      "Cd": {
+        "mean": 0.4861978931086404,
+        "min": 0.4796999394893646,
+        "max": 0.49477848410606384,
+        "Re_crit_est": 764.85265,
+        "max_abs_slope": 0.0004689102570837143,
+        "signed_slope": 0.0004689102570837143
+      },
+      "Lr_over_H": {
+        "valid_points": 4,
+        "mean": 19.432478857283876,
+        "min": 17.727558103381142,
+        "max": 20.464762045652527,
+        "Re_crit_est": 764.85265,
+        "max_abs_slope": 0.10206954346837835,
+        "signed_slope": -0.10206954346837835
+      },
+      "div_dimless_rms": {
+        "mean": 0.02647616128836359,
+        "max": 0.03285837918519974
+      }
+    },
+    "hopf_transition": {
+      "num_points": 5,
+      "re_range": [
+        776.0468,
+        793.065
+      ],
+      "Cd": {
+        "mean": 0.5646738052368164,
+        "min": 0.4979863166809082,
+        "max": 0.6393564939498901,
+        "Re_crit_est": 786.6831999999999,
+        "max_abs_slope": 0.01610792199305459,
+        "signed_slope": 0.01610792199305459
+      },
+      "Lr_over_H": {
+        "valid_points": 5,
+        "mean": 10.611035382454293,
+        "min": 6.133447852614573,
+        "max": 16.77283036070345,
+        "Re_crit_est": 782.4286,
+        "max_abs_slope": 1.8495318135785992,
+        "signed_slope": -1.8495318135785992
+      },
+      "div_dimless_rms": {
+        "mean": 0.034899722784757614,
+        "max": 0.03727755695581436
+      }
+    },
+    "developed_shedding": {
+      "num_points": 23,
+      "re_range": [
+        806.473,
+        2173.5133
+      ],
+      "Cd": {
+        "mean": 0.7907378595808278,
+        "min": 0.6325907707214355,
+        "max": 0.8615580201148987,
+        "Re_crit_est": 929.0526500000001,
+        "max_abs_slope": 0.0005200762915973837,
+        "signed_slope": 0.0005200762915973837
+      },
+      "Lr_over_H": {
+        "valid_points": 23,
+        "mean": 4.570667025259595,
+        "min": 4.3774705011700785,
+        "max": 5.237906220701845,
+        "Re_crit_est": 929.0526500000001,
+        "max_abs_slope": 0.005701014350114611,
+        "signed_slope": -0.005701014350114611
+      },
+      "div_dimless_rms": {
+        "mean": 0.02509840100031832,
+        "max": 0.031870655715465546
+      }
+    },
+    "ood_high": {
+      "num_points": 3,
+      "re_range": [
+        2236.1815,
+        2300.0
+      ],
+      "Cd": {
+        "mean": 0.8514299591382345,
+        "min": 0.8474100232124329,
+        "max": 0.8550423979759216,
+        "Re_crit_est": 2284.0454,
+        "max_abs_slope": 0.00013875098761222495,
+        "signed_slope": -0.00013875098761222495
+      },
+      "Lr_over_H": {
+        "valid_points": 3,
+        "mean": 4.381922075698654,
+        "min": 4.380408086135349,
+        "max": 4.382839475857834,
+        "Re_crit_est": 2284.0454,
+        "max_abs_slope": 6.614327427295247e-05,
+        "signed_slope": -6.614327427295247e-05
+      },
+      "div_dimless_rms": {
+        "mean": 0.031671782955527306,
+        "max": 0.03337511047720909
+      }
+    }
+  },
+  "synthetic_sweep": [
+    {
+      "Re": 50.0,
+      "flow_regime": "ood_low",
+      "Cd": 0.7511288523674011,
+      "Cl": 0.842864453792572,
+      "Cf_global": 0.05996252968907356,
+      "Lr_over_H": 3.983001569913632,
+      "Lr_over_H_u0": 1.2201303010570894,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.023238014429807663,
+      "div_dimless_mae": 0.0161539688706398
+    },
+    {
+      "Re": 85.0644,
+      "flow_regime": "steady_subcritical",
+      "Cd": 0.6687183976173401,
+      "Cl": 0.8321519494056702,
+      "Cf_global": 0.034904710948467255,
+      "Lr_over_H": 9.11412398354543,
+      "Lr_over_H_u0": 3.037407542343109,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.015424137935042381,
+      "div_dimless_mae": 0.010947800241410732
+    },
+    {
+      "Re": 127.6101,
+      "flow_regime": "steady_subcritical",
+      "Cd": 0.6012945175170898,
+      "Cl": 0.8091686964035034,
+      "Cf_global": 0.022568318992853165,
+      "Lr_over_H": 13.033181612281435,
+      "Lr_over_H_u0": 10.857023579404359,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.013263557106256485,
+      "div_dimless_mae": 0.008879665285348892
+    },
+    {
+      "Re": 170.1557,
+      "flow_regime": "steady_subcritical",
+      "Cd": 0.5582060813903809,
+      "Cl": 0.7845067381858826,
+      "Cf_global": 0.01602112129330635,
+      "Lr_over_H": 15.91203328091364,
+      "Lr_over_H_u0": 2.0784474125465238,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.013221971690654755,
+      "div_dimless_mae": 0.008441600948572159
+    },
+    {
+      "Re": 212.7014,
+      "flow_regime": "steady_subcritical",
+      "Cd": 0.5324472784996033,
+      "Cl": 0.7615810632705688,
+      "Cf_global": 0.012199217453598976,
+      "Lr_over_H": 19.194728652479302,
+      "Lr_over_H_u0": 1.1841497568476882,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.013809790834784508,
+      "div_dimless_mae": 0.008556862361729145
+    },
+    {
+      "Re": 255.2471,
+      "flow_regime": "steady_subcritical",
+      "Cd": 0.5149053335189819,
+      "Cl": 0.7391887307167053,
+      "Cf_global": 0.009601677767932415,
+      "Lr_over_H": 20.610335026820533,
+      "Lr_over_H_u0": 2.024679697865792,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.014664394780993462,
+      "div_dimless_mae": 0.008902731351554394
+    },
+    {
+      "Re": 297.7927,
+      "flow_regime": "steady_subcritical",
+      "Cd": 0.5016579627990723,
+      "Cl": 0.7174539566040039,
+      "Cf_global": 0.007833431474864483,
+      "Lr_over_H": null,
+      "Lr_over_H_u0": 2.0856588473360462,
+      "Lr_status": "unreattached_within_domain",
+      "div_dimless_rms": 0.015611664392054081,
+      "div_dimless_mae": 0.009450245648622513
+    },
+    {
+      "Re": 340.3384,
+      "flow_regime": "steady_subcritical",
+      "Cd": 0.4919970631599426,
+      "Cl": 0.6971809267997742,
+      "Cf_global": 0.007318590767681599,
+      "Lr_over_H": null,
+      "Lr_over_H_u0": 2.110004334683179,
+      "Lr_status": "unreattached_within_domain",
+      "div_dimless_rms": 0.016708631068468094,
+      "div_dimless_mae": 0.010099759325385094
+    },
+    {
+      "Re": 382.8841,
+      "flow_regime": "steady_subcritical",
+      "Cd": 0.48563507199287415,
+      "Cl": 0.679319441318512,
+      "Cf_global": 0.00723525695502758,
+      "Lr_over_H": null,
+      "Lr_over_H_u0": 2.066753150683439,
+      "Lr_status": "unreattached_within_domain",
+      "div_dimless_rms": 0.017918137833476067,
+      "div_dimless_mae": 0.010888849385082722
+    },
+    {
+      "Re": 425.4297,
+      "flow_regime": "steady_subcritical",
+      "Cd": 0.4818279445171356,
+      "Cl": 0.6646987199783325,
+      "Cf_global": 0.007154567167162895,
+      "Lr_over_H": null,
+      "Lr_over_H_u0": 2.039762377924328,
+      "Lr_status": "unreattached_within_domain",
+      "div_dimless_rms": 0.019129334017634392,
+      "div_dimless_mae": 0.011745124123990536
+    },
+    {
+      "Re": 467.9754,
+      "flow_regime": "steady_subcritical",
+      "Cd": 0.4797991216182709,
+      "Cl": 0.6539400815963745,
+      "Cf_global": 0.007053771056234837,
+      "Lr_over_H": null,
+      "Lr_over_H_u0": 2.0590240893842613,
+      "Lr_status": "unreattached_within_domain",
+      "div_dimless_rms": 0.020273953676223755,
+      "div_dimless_mae": 0.012539487332105637
+    },
+    {
+      "Re": 510.521,
+      "flow_regime": "steady_subcritical",
+      "Cd": 0.4791141152381897,
+      "Cl": 0.647695779800415,
+      "Cf_global": 0.006957066245377064,
+      "Lr_over_H": null,
+      "Lr_over_H_u0": 3.3012490985847847,
+      "Lr_status": "unreattached_within_domain",
+      "div_dimless_rms": 0.021319419145584106,
+      "div_dimless_mae": 0.013247550465166569
+    },
+    {
+      "Re": 553.0667,
+      "flow_regime": "weak_flapping",
+      "Cd": 0.4796999394893646,
+      "Cl": 0.6467666625976562,
+      "Cf_global": 0.006873718462884426,
+      "Lr_over_H": null,
+      "Lr_over_H_u0": 3.385879190231219,
+      "Lr_status": "unreattached_within_domain",
+      "div_dimless_rms": 0.022294532507658005,
+      "div_dimless_mae": 0.013875436969101429
+    },
+    {
+      "Re": 595.6124,
+      "flow_regime": "weak_flapping",
+      "Cd": 0.4818260371685028,
+      "Cl": 0.6514886021614075,
+      "Cf_global": 0.006761438213288784,
+      "Lr_over_H": null,
+      "Lr_over_H_u0": 3.5022709168169968,
+      "Lr_status": "unreattached_within_domain",
+      "div_dimless_rms": 0.023325707763433456,
+      "div_dimless_mae": 0.014492986723780632
+    },
+    {
+      "Re": 638.158,
+      "flow_regime": "weak_flapping",
+      "Cd": 0.4855416417121887,
+      "Cl": 0.6591329574584961,
+      "Cf_global": 0.006558520253747702,
+      "Lr_over_H": null,
+      "Lr_over_H_u0": 8.811439164161422,
+      "Lr_status": "unreattached_within_domain",
+      "div_dimless_rms": 0.024330440908670425,
+      "div_dimless_mae": 0.015107439830899239
+    },
+    {
+      "Re": 680.7037,
+      "flow_regime": "weak_flapping",
+      "Cd": 0.48824548721313477,
+      "Cl": 0.6577831506729126,
+      "Cf_global": 0.00627623638138175,
+      "Lr_over_H": 20.464762045652527,
+      "Lr_over_H_u0": 2.8042177668761736,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.024637190625071526,
+      "div_dimless_mae": 0.015194163657724857
+    },
+    {
+      "Re": 723.2494,
+      "flow_regime": "weak_flapping",
+      "Cd": 0.48502323031425476,
+      "Cl": 0.6461687088012695,
+      "Cf_global": 0.005973830819129944,
+      "Lr_over_H": 20.393403775968732,
+      "Lr_over_H_u0": 1.9752516246988372,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.02596968226134777,
+      "div_dimless_mae": 0.01616779714822769
+    },
+    {
+      "Re": 757.9131,
+      "flow_regime": "weak_flapping",
+      "Cd": 0.48827043175697327,
+      "Cl": 0.6525124907493591,
+      "Cf_global": 0.005505439825356007,
+      "Lr_over_H": 19.14419150413311,
+      "Lr_over_H_u0": 1.8807710943249394,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.03191719576716423,
+      "div_dimless_mae": 0.019641466438770294
+    },
+    {
+      "Re": 771.7922,
+      "flow_regime": "weak_flapping",
+      "Cd": 0.49477848410606384,
+      "Cl": 0.6518835425376892,
+      "Cf_global": 0.005192661192268133,
+      "Lr_over_H": 17.727558103381142,
+      "Lr_over_H_u0": 0.44238249050324374,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.03285837918519974,
+      "div_dimless_mae": 0.020836131647229195
+    },
+    {
+      "Re": 776.0468,
+      "flow_regime": "hopf_transition",
+      "Cd": 0.4979863166809082,
+      "Cl": 0.6550008058547974,
+      "Cf_global": 0.0051844255067408085,
+      "Lr_over_H": 16.77283036070345,
+      "Lr_over_H_u0": 0.3118841552866111,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.03260120749473572,
+      "div_dimless_mae": 0.02101154997944832
+    },
+    {
+      "Re": 780.3013,
+      "flow_regime": "hopf_transition",
+      "Cd": 0.5087054371833801,
+      "Cl": 0.6690653562545776,
+      "Cf_global": 0.005321154370903969,
+      "Lr_over_H": 15.5244968929455,
+      "Lr_over_H_u0": 0.20689562107167325,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.032939981669187546,
+      "div_dimless_mae": 0.0216059610247612
+    },
+    {
+      "Re": 784.5559,
+      "flow_regime": "hopf_transition",
+      "Cd": 0.554394006729126,
+      "Cl": 0.7281448245048523,
+      "Cf_global": 0.006008979864418507,
+      "Lr_over_H": 7.655478838894025,
+      "Lr_over_H_u0": 1.7415150275971083,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.03727755695581436,
+      "div_dimless_mae": 0.024456094950437546
+    },
+    {
+      "Re": 788.8105,
+      "flow_regime": "hopf_transition",
+      "Cd": 0.6229267716407776,
+      "Cl": 0.8219041228294373,
+      "Cf_global": 0.00652071088552475,
+      "Lr_over_H": 6.968922967113928,
+      "Lr_over_H_u0": 6.968922967113928,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.03675003722310066,
+      "div_dimless_mae": 0.02439100295305252
+    },
+    {
+      "Re": 793.065,
+      "flow_regime": "hopf_transition",
+      "Cd": 0.6393564939498901,
+      "Cl": 0.8521690368652344,
+      "Cf_global": 0.006500283721834421,
+      "Lr_over_H": 6.133447852614573,
+      "Lr_over_H_u0": 6.133447852614573,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.03492983058094978,
+      "div_dimless_mae": 0.022976888343691826
+    },
+    {
+      "Re": 806.473,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.6325907707214355,
+      "Cl": 0.8512821197509766,
+      "Cf_global": 0.006598662119358778,
+      "Lr_over_H": 5.237906220701845,
+      "Lr_over_H_u0": 5.237906220701845,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.031870655715465546,
+      "div_dimless_mae": 0.020242707803845406
+    },
+    {
+      "Re": 833.3249,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.6328675746917725,
+      "Cl": 0.8521779179573059,
+      "Cf_global": 0.006827810779213905,
+      "Lr_over_H": 5.210984302024159,
+      "Lr_over_H_u0": 5.210984302024159,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.02909158356487751,
+      "div_dimless_mae": 0.0180421844124794
+    },
+    {
+      "Re": 897.1434,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.6642652153968811,
+      "Cl": 0.8703738451004028,
+      "Cf_global": 0.006326800677925348,
+      "Lr_over_H": 5.180447740323892,
+      "Lr_over_H_u0": 5.180447740323892,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.024878188967704773,
+      "div_dimless_mae": 0.015259185805916786
+    },
+    {
+      "Re": 960.9619,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.6974557042121887,
+      "Cl": 0.86186283826828,
+      "Cf_global": 0.005646714009344578,
+      "Lr_over_H": 4.816617556021103,
+      "Lr_over_H_u0": 4.816617556021103,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.02337203174829483,
+      "div_dimless_mae": 0.0140297282487154
+    },
+    {
+      "Re": 1024.7804,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.7204753756523132,
+      "Cl": 0.8493306636810303,
+      "Cf_global": 0.005298730917274952,
+      "Lr_over_H": 4.576863013781795,
+      "Lr_over_H_u0": 4.576863013781795,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.02299971505999565,
+      "div_dimless_mae": 0.013681204989552498
+    },
+    {
+      "Re": 1088.5989,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.7371142506599426,
+      "Cl": 0.8423312306404114,
+      "Cf_global": 0.005033716559410095,
+      "Lr_over_H": 4.538423500977471,
+      "Lr_over_H_u0": 4.538423500977471,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.02303254045546055,
+      "div_dimless_mae": 0.01367759145796299
+    },
+    {
+      "Re": 1152.4173,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.7509860396385193,
+      "Cl": 0.8414783477783203,
+      "Cf_global": 0.004813236650079489,
+      "Lr_over_H": 4.526915413398115,
+      "Lr_over_H_u0": 4.526915413398115,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.022929567843675613,
+      "div_dimless_mae": 0.01358109898865223
+    },
+    {
+      "Re": 1216.2358,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.7642430663108826,
+      "Cl": 0.8457368016242981,
+      "Cf_global": 0.004625075496733189,
+      "Lr_over_H": 4.520027402850085,
+      "Lr_over_H_u0": 4.520027402850085,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.02265358716249466,
+      "div_dimless_mae": 0.01333590317517519
+    },
+    {
+      "Re": 1280.0543,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.7778480052947998,
+      "Cl": 0.8536209464073181,
+      "Cf_global": 0.0044662500731647015,
+      "Lr_over_H": 4.510575606068859,
+      "Lr_over_H_u0": 4.510575606068859,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.022310998290777206,
+      "div_dimless_mae": 0.013081328012049198
+    },
+    {
+      "Re": 1343.8728,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.7919239401817322,
+      "Cl": 0.8634306192398071,
+      "Cf_global": 0.004327722359448671,
+      "Lr_over_H": 4.4989728316217885,
+      "Lr_over_H_u0": 4.4989728316217885,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.02208021469414234,
+      "div_dimless_mae": 0.012907013297080994
+    },
+    {
+      "Re": 1407.6913,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.8059659600257874,
+      "Cl": 0.8734795451164246,
+      "Cf_global": 0.004195054527372122,
+      "Lr_over_H": 4.488240970999801,
+      "Lr_over_H_u0": 4.488240970999801,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.02214074321091175,
+      "div_dimless_mae": 0.012932196259498596
+    },
+    {
+      "Re": 1471.5098,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.8191549777984619,
+      "Cl": 0.882430911064148,
+      "Cf_global": 0.004049038980156183,
+      "Lr_over_H": 4.479461762912183,
+      "Lr_over_H_u0": 4.479461762912183,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.022542309015989304,
+      "div_dimless_mae": 0.013202955015003681
+    },
+    {
+      "Re": 1535.3283,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.8307577967643738,
+      "Cl": 0.8895891904830933,
+      "Cf_global": 0.003882541786879301,
+      "Lr_over_H": 4.470715733487534,
+      "Lr_over_H_u0": 4.470715733487534,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.023197287693619728,
+      "div_dimless_mae": 0.013703023083508015
+    },
+    {
+      "Re": 1599.1468,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.8403490781784058,
+      "Cl": 0.8949640393257141,
+      "Cf_global": 0.003699970431625843,
+      "Lr_over_H": 4.46002895287576,
+      "Lr_over_H_u0": 4.46002895287576,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.023967115208506584,
+      "div_dimless_mae": 0.014261004514992237
+    },
+    {
+      "Re": 1662.9653,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.8478110432624817,
+      "Cl": 0.8990795016288757,
+      "Cf_global": 0.0035145259462296963,
+      "Lr_over_H": 4.4475395107366875,
+      "Lr_over_H_u0": 4.4475395107366875,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.024729980155825615,
+      "div_dimless_mae": 0.014799751341342926
+    },
+    {
+      "Re": 1726.7838,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.8532599210739136,
+      "Cl": 0.9026429057121277,
+      "Cf_global": 0.003342241747304797,
+      "Lr_over_H": 4.43374639860322,
+      "Lr_over_H_u0": 4.43374639860322,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.025409331545233727,
+      "div_dimless_mae": 0.015272150747478008
+    },
+    {
+      "Re": 1790.6023,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.856977105140686,
+      "Cl": 0.9062104821205139,
+      "Cf_global": 0.003194244112819433,
+      "Lr_over_H": 4.418403954957314,
+      "Lr_over_H_u0": 4.418403954957314,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.025974268093705177,
+      "div_dimless_mae": 0.015660252422094345
+    },
+    {
+      "Re": 1854.4208,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.8593398332595825,
+      "Cl": 0.9100071787834167,
+      "Cf_global": 0.0030670883134007454,
+      "Lr_over_H": 4.402535360154525,
+      "Lr_over_H_u0": 4.402535360154525,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.02642885036766529,
+      "div_dimless_mae": 0.01601390354335308
+    },
+    {
+      "Re": 1918.2393,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.8607339262962341,
+      "Cl": 0.9139765501022339,
+      "Cf_global": 0.002955646952614188,
+      "Lr_over_H": 4.389770057880074,
+      "Lr_over_H_u0": 4.389770057880074,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.026797324419021606,
+      "div_dimless_mae": 0.01634550280869007
+    },
+    {
+      "Re": 1982.0578,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.8614456653594971,
+      "Cl": 0.9179590344429016,
+      "Cf_global": 0.0028514922596514225,
+      "Lr_over_H": 4.381283523393029,
+      "Lr_over_H_u0": 4.381283523393029,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.027110017836093903,
+      "div_dimless_mae": 0.01665044017136097
+    },
+    {
+      "Re": 2045.8763,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.8615580201148987,
+      "Cl": 0.9218433499336243,
+      "Cf_global": 0.0027491284999996424,
+      "Lr_over_H": 4.3774705011700785,
+      "Lr_over_H_u0": 4.3774705011700785,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.027408750727772713,
+      "div_dimless_mae": 0.016933266073465347
+    },
+    {
+      "Re": 2109.6948,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.8608863353729248,
+      "Cl": 0.9256027936935425,
+      "Cf_global": 0.00265105115249753,
+      "Lr_over_H": 4.3777991680708706,
+      "Lr_over_H_u0": 4.3777991680708706,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.027796871960163116,
+      "div_dimless_mae": 0.017232656478881836
+    },
+    {
+      "Re": 2173.5133,
+      "flow_regime": "developed_shedding",
+      "Cd": 0.8589611649513245,
+      "Cl": 0.9291744828224182,
+      "Cf_global": 0.002555795479565859,
+      "Lr_over_H": 4.38061209796051,
+      "Lr_over_H_u0": 4.38061209796051,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.028541289269924164,
+      "div_dimless_mae": 0.017730573192238808
+    },
+    {
+      "Re": 2236.1815,
+      "flow_regime": "ood_high",
+      "Cd": 0.8550423979759216,
+      "Cl": 0.9320963025093079,
+      "Cf_global": 0.002480091992765665,
+      "Lr_over_H": 4.382839475857834,
+      "Lr_over_H_u0": 4.382839475857834,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.03013562597334385,
+      "div_dimless_mae": 0.018734963610768318
+    },
+    {
+      "Re": 2268.0908,
+      "flow_regime": "ood_high",
+      "Cd": 0.8518374562263489,
+      "Cl": 0.933017373085022,
+      "Cf_global": 0.0024491283111274242,
+      "Lr_over_H": 4.382518665102779,
+      "Lr_over_H_u0": 4.382518665102779,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.031504612416028976,
+      "div_dimless_mae": 0.019607873633503914
+    },
+    {
+      "Re": 2300.0,
+      "flow_regime": "ood_high",
+      "Cd": 0.8474100232124329,
+      "Cl": 0.9332059621810913,
+      "Cf_global": 0.0024222147185355425,
+      "Lr_over_H": 4.380408086135349,
+      "Lr_over_H_u0": 4.380408086135349,
+      "Lr_status": "ok",
+      "div_dimless_rms": 0.03337511047720909,
+      "div_dimless_mae": 0.020818520337343216
+    }
+  ]
+}

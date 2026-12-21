@@ -1,0 +1,192 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2606                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      blockMeshDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+scale       1;
+
+// Base obstacle dimensions (in meters)
+L_obs       0.017; // 17 mm length
+H_obs       0.010; // 10 mm height
+
+// Proportional domain dimensions scaled to obstacle
+x_up        #eval{ 5 * $L_obs };  // Upstream extent
+x_down      #eval{ 15.0 * $L_obs }; // Downstream extent
+y_pad       #eval{ 16.0 * $H_obs };  // Top clearance height
+z_dim       #eval{ 0.1 * $H_obs };  // 2D depth layer thickness (1mm)
+
+y1_target   0.0001;
+
+x0          0;
+x1          $x_up;
+x2          #eval{ $x1 + $L_obs };
+x3          #eval{ $x2 + $x_down };
+
+y0          0;
+y1          $H_obs;
+y2          #eval{ $y1 + $y_pad };
+
+z0          0;
+z1          $z_dim;
+
+nx1         62;
+nx2         100;
+nx3         160;
+ny1         40;
+ny2         100;
+nz          1;
+
+vertices
+(
+    // z = z0 (Front / z0 plane)
+    ($x0 $y0 $z0)  //  0
+    ($x1 $y0 $z0)  //  1
+    ($x2 $y0 $z0)  //  2
+    ($x3 $y0 $z0)  //  3
+
+    ($x0 $y1 $z0)  //  4
+    ($x1 $y1 $z0)  //  5
+    ($x2 $y1 $z0)  //  6
+    ($x3 $y1 $z0)  //  7
+
+    ($x0 $y2 $z0)  //  8
+    ($x1 $y2 $z0)  //  9
+    ($x2 $y2 $z0)  // 10
+    ($x3 $y2 $z0)  // 11
+
+    // z = z1 (Back / z1 plane)
+    ($x0 $y0 $z1)  // 12
+    ($x1 $y0 $z1)  // 13
+    ($x2 $y0 $z1)  // 14
+    ($x3 $y0 $z1)  // 15
+
+    ($x0 $y1 $z1)  // 16
+    ($x1 $y1 $z1)  // 17
+    ($x2 $y1 $z1)  // 18
+    ($x3 $y1 $z1)  // 19
+
+    ($x0 $y2 $z1)  // 20
+    ($x1 $y2 $z1)  // 21
+    ($x2 $y2 $z1)  // 22
+    ($x3 $y2 $z1)  // 23
+);
+
+edges
+(
+);
+
+x_up     0.02; 
+
+x_down   ( (0.4 0.7 23) (0.3 0.2 1) (0.3 0.1 3) );
+
+y_side1  ( (0.5 0.5 5) (0.5 0.5 0.2) );
+
+y_side2  ((0.5 0.8 41) (0.5 0.2 2));
+
+blocks
+(
+    // Bottom left
+    hex ( 0  1  5  4 12 13 17 16) ($nx1 $ny1 $nz) simpleGrading ($x_up $y_side1 1)
+    // Bottom right
+    hex ( 2  3  7  6 14 15 19 18) ($nx3 $ny1 $nz) simpleGrading ($x_down $y_side1 1)
+
+    // Top left
+    hex ( 4  5  9  8 16 17 21 20) ($nx1 $ny2 $nz) simpleGrading ($x_up $y_side2 1)
+    // Top mid (above obstacle)
+    hex ( 5  6 10  9 17 18 22 21) ($nx2 $ny2 $nz) simpleGrading (1     $y_side2 1)
+    // Top right
+    hex ( 6  7 11 10 18 19 23 22) ($nx3 $ny2 $nz) simpleGrading ($x_down $y_side2 1)
+);
+
+boundary
+(
+    obstacle
+    {
+        type    wall;
+        faces
+        (
+            ( 1 13 17  5)
+            ( 5 17 18  6)
+            ( 6 18 14  2)
+        );
+    }
+
+    inlet
+    {
+        type    patch;
+        faces
+        (
+            ( 0 12 16  4)
+            ( 4 16 20  8)
+        );
+    }
+
+    outlet
+    {
+        type    patch;
+        faces
+        (
+            ( 3  7 19 15)
+            ( 7 11 23 19)
+        );
+    }
+
+    bottomWall
+    {
+        type    wall;
+        faces
+        (
+            ( 0  1 13 12)
+            ( 2  3 15 14)
+        );
+    }
+
+    topWall
+    {
+        type    patch;
+        faces
+        (
+            ( 8 20 21  9)
+            ( 9 21 22 10)
+            (10 22 23 11)
+        );
+    }
+
+    frontAndBack
+    {
+        type    empty;
+        faces
+        (
+            // Front faces
+            ( 0  4  5  1)
+            ( 2  6  7  3)
+            ( 4  8  9  5)
+            ( 5  9 10  6)
+            ( 6 10 11  7)
+
+            // Back faces
+            (12 13 17 16)
+            (14 18 19 15)
+            (16 17 21 20)
+            (17 18 22 21)
+            (18 19 23 22)
+        );
+    }
+);
+
+mergePatchPairs
+(
+);
+
+// ************************************************************************* //
